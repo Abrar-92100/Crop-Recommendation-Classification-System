@@ -1,11 +1,4 @@
-!mamba install pandas numpy matplotlib seaborn scikit-learn
 
-!mamba install pandas numpy matplotlib seaborn scikit-learn
-
-import pandas as pd
-import numpy as np
-import matplotlib.pyplot as plt
-import seaborn as sns
 
 # Importing the required libraries for the Crop Recommendation project
 
@@ -392,8 +385,6 @@ print("\nSample Prediction:", prediction[0])
 
 print("\nProject completed successfully!")
 
-from IPython.display import FileLink, display
-display(FileLink('crop_recommendation_model.pkl'))
 
 import os
 print(os.path.exists('crop_recommendation_model.pkl'))
