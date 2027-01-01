@@ -73,6 +73,8 @@ The project includes the following visualizations:
 3. Open `CROP-RECOMMENDATION-CLEAN.ipynb` using Jupyter Notebook.
 4. Run the notebook cells to explore the dataset, train the models, and evaluate their performance.
 
+## Kaggle Crop recommendation link: https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset
+
 ## Author
 **Abrar Al Maashari**
 
